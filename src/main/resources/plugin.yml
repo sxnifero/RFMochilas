@@ -1,0 +1,11 @@
+name: RFMochilas
+version: '1.0'
+main: redefenix.mochilas.Main
+api-version: '1.21'
+author: sxnifero
+website: "https://github.com/sxnifero"
+commands:
+  mochila:
+    description: "Abre o menu de mochilas e resgate."
+    usage: "/mochila"
+    aliases: [mochilas]

@@ -1,0 +1,22 @@
+# Build output
+target/
+*.class
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local server files
+plugins/
+logs/
+world*/
+eula.txt
+server.properties
